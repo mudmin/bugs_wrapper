@@ -12,8 +12,8 @@ in its own window using Microsoft Edge WebView2. It shows:
 
 ## Run it
 
-Download `UserSpiceWrapper.exe` (and optionally `api.dat`), put them in the same folder, and run the
-exe. .NET is bundled into the exe, so nothing needs installing. WebView2 is part of Windows 11; on an
+Download [`dist/UserSpiceWrapper.exe`](dist/UserSpiceWrapper.exe) (and optionally
+[`dist/api.dat`](dist/api.dat)), put them in the same folder, and run the exe. .NET is bundled into the exe, so nothing needs installing. WebView2 is part of Windows 11; on an
 older Windows 10 PC the app offers the download page if it's missing.
 
 The exe isn't code-signed, so Windows SmartScreen may say "Windows protected your PC". Click
