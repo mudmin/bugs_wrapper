@@ -1,0 +1,10 @@
+# UserSpice Wrapper: the site this app opens.
+#
+# The first URL is the start page. Its origin (scheme://host[:port]) loads inside the app;
+# links anywhere else open in your default browser. Add more URLs, one per line, to let
+# other origins load inside the app too (a single sign-on server, for example).
+#
+# https only, except http://localhost for testing. Lines starting with # are ignored.
+# Without this file the app opens https://bugs.userspice.com/
+
+https://bugs.userspice.com/
